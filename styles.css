@@ -14,3 +14,16 @@ aside{height:100dvh;position:sticky;top:0;padding:14px 10px;min-height:0}.brand{
 
 /* 24.4.1 */
 aside{background:#00205c}nav button.active{background:#0032a1}nav button:hover,nav summary:hover{background:#123e80}.inv-counter strong,.b18-metric strong,.donut-center strong,.metric,.legend-amount,.availability b,.inv-table td strong,.trailer-number{color:#294f65;font-weight:650}.danger-metric .metric{color:#c45656}.neutral-metric .metric{color:#74808d}.inv-counter span,.b18-metric small{font-size:12px;font-weight:500;color:#607586}.inv-table th{font-size:12px;font-weight:500;color:#607586;background:#edf2f6}.inv-sort{font-weight:500}.b18-metric{background:#edf2f6}.b18-status{font-weight:550}.b18-status.delivered,.b18-status.loaded,.b18-status.dispatched{color:#2678b6}.b18-status.empty{color:#168579}.b18-status.assigned,.b18-status.pickup{color:#8956b3}.b18-status.damaged{color:#c45656}.b18-text-action{border:0;background:none;color:#2678b6;font-weight:550}.b18-text-action:hover{text-decoration:underline}.edit-menu-button{display:block;width:100%;margin-top:9px;text-align:left}.operator-wrap{position:relative;display:inline-block}.operator-number{border:0;background:none;color:#294f65;font-weight:650;text-decoration:underline dotted;text-underline-offset:4px;padding:0}.operator-tip{display:none;position:absolute;left:0;top:100%;z-index:4;background:#00205c;color:white;padding:5px 9px;border-radius:6px;font-size:12px;white-space:nowrap}.operator-wrap:hover .operator-tip,.operator-wrap:focus-within .operator-tip{display:block}
+
+/* 24.4.2 — visual refinement */
+nav button,nav summary{color:#b4c8e0;font-weight:600}
+nav button.active,nav button.active:hover{background:#0032a1;color:#fff}
+.b18-tabs .op-save,.b18-toolbar .op-save{background:#0032a1;color:#fff}
+.inv-counter.EMPTY{color:#16765e}.inv-counter.LOADED{color:#286b9c}.inv-counter.ASSIGNED{color:#7950a5}.inv-counter.STORAGE{color:#64717e}.inv-counter.DAMAGED{color:#9e3c50}
+.inv-counter strong,.inv-counter span{color:inherit}
+.inv-status{border-radius:999px;padding:3px 10px}
+.b18-actions .b18-text-action{border:1px solid transparent;border-radius:7px;padding:7px 10px;font-size:13px;font-weight:600;line-height:1.3;background:#e0effb;color:#286b9c;white-space:nowrap}
+.b18-actions .b18-text-action.unload{background:#e1f2e8;color:#287c50}
+.b18-actions .b18-text-action.pickup{background:#ece5f6;color:#7955a5}
+.b18-actions .b18-text-action.return{background:#d9f3f3;color:#087f89}
+.b18-actions .b18-text-action:hover{filter:brightness(.96);text-decoration:none}
