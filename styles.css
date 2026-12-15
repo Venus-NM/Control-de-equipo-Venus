@@ -29,3 +29,6 @@ nav button.active,nav button.active:hover{background:#0032a1;color:#fff}
 .b18-actions .b18-text-action:hover{filter:brightness(.96);text-decoration:none}
 /* 24.5 DO */
 .do-tone.green{background:#e1f2e8;color:#287c50}.do-tone.purple{background:#eee4f8;color:#7950a5}.do-tone.amber{background:#fff0d9;color:#a36b18}.do-tone.indigo{background:#e1e7fa;color:#465ba4}.do-tone.blue{background:#e0effb;color:#286b9c}.do-tone.aqua{background:#d9f3f3;color:#087f89}.do-tone.neutral{background:#edf2f6;color:#294f65}.do-tone strong,.do-tone small{color:inherit}.do-action{border:1px solid transparent;border-radius:7px;padding:7px 10px!important;font-weight:600;white-space:nowrap;cursor:pointer}.do-action:hover{filter:brightness(.96)}.do-status{font-weight:600}.do-status.green{color:#16765e}.do-status.purple{color:#7950a5}.do-status.amber{color:#a36b18}.do-status.indigo{color:#465ba4}.do-status.blue{color:#286b9c}.do-status.aqua{color:#087f89}.do-status.red{color:#9e3c50}.do-counts:has(> :nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+
+/* 24.6.4 PDM */
+.pdm-counts{grid-template-columns:repeat(5,minmax(0,1fr))}@media(max-width:850px){.pdm-counts{grid-template-columns:repeat(2,minmax(0,1fr))}}
