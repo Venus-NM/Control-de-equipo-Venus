@@ -57,3 +57,4 @@ nav button.active,nav button.active:hover{background:#0032a1;color:#fff}
 .desk-tools button[data-format=bold]{font-weight:800}.desk-tools button[data-format=italic]{font-style:italic}.desk-tools button[data-format=underline]{text-decoration:underline}.desk-tools button[data-format=strikeThrough]{text-decoration:line-through}
 .desk-tools button[data-format=insertUnorderedList],.desk-tools button[data-format=justifyLeft],.desk-tools button[data-format=hiliteColor]{margin-left:6px}
 .desk-note.selected{border-left:4px solid #0032a1;padding-left:9px}.desk-list>small{color:#607586}
+.operation-icon{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;margin-right:5px}
